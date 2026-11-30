@@ -1,4 +1,4 @@
-# Julekalender (mal)
+# Julekalender (mal) !!
 
 Nettside med 24 luker. Hver luke har en kort tekst og knapper til Apple Music og Spotify (tom lenke skjuler knappen).
 Ren HTML, CSS og JavaScript. Ingen innlogging for mottakerne, ingen sporing og ingen byggesteg.
